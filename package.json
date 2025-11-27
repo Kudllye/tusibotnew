@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-school-bot",
+  "version": "1.0.0",
+  "description": "Bot escolar con servidor QR web",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "express": "^4.18.2",
+    "qrcode": "^1.5.3",
+    "pino": "^8.16.1"
+  }
+}
